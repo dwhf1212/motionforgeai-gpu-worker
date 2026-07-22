@@ -1,0 +1,10 @@
+{
+  "schema": "motionforge-gpu-worker-source-export-v1",
+  "source_revision": "6991a52b78f850c32d1004270229503b1034b820",
+  "export_scope": "allowlisted-working-tree",
+  "source_changes_included": true,
+  "version": "1.1.1",
+  "contains_credentials": false,
+  "contains_models_or_loras": false,
+  "contains_desktop_private_source": false
+}

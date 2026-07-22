@@ -1,0 +1,93 @@
+{
+  "builder_tools": {
+    "dependency_count": 11,
+    "pip_audit": "builder-tools.pip-audit.json",
+    "pip_audit_exit": 0,
+    "requirements": "builder-tools.requirements.txt",
+    "status": "PASSED",
+    "vulnerability_records": 0
+  },
+  "completed_at": "2026-07-22T04:41:05+00:00",
+  "components": [
+    {
+      "name": "motionforge-control-plane",
+      "pip_audit": "control-plane.pip-audit.json",
+      "pip_audit_exit": 0,
+      "requirements": "control-plane.requirements.txt",
+      "runtime_dependency_count": 44,
+      "sbom": "control-plane.cyclonedx.json",
+      "sbom_component_count": 44,
+      "smoke_version": "1.1.1",
+      "status": "PASSED",
+      "vulnerability_records": 0,
+      "wheel": {
+        "bytes": 68626,
+        "filename": "motionforge_control_plane-1.1.1-py3-none-any.whl",
+        "sha256": "4ac125300f4478311cc26f665b484483af5cc86bba77ff4b6df7963f37664bcd"
+      }
+    },
+    {
+      "name": "motionforge-gpu-agent",
+      "pip_audit": "gpu-agent.pip-audit.json",
+      "pip_audit_exit": 0,
+      "requirements": "gpu-agent.requirements.txt",
+      "runtime_dependency_count": 18,
+      "sbom": "gpu-agent.cyclonedx.json",
+      "sbom_component_count": 18,
+      "smoke_version": "1.1.1",
+      "status": "PASSED",
+      "vulnerability_records": 0,
+      "wheel": {
+        "bytes": 30697,
+        "filename": "motionforge_gpu_agent-1.1.1-py3-none-any.whl",
+        "sha256": "16a078aebfa4b89632a11dde6ed39d51a58890436ef0ccf8d98d6d82668867e4"
+      }
+    },
+    {
+      "name": "motionforge-model-packager",
+      "pip_audit": "model-packager.pip-audit.json",
+      "pip_audit_exit": 0,
+      "requirements": "model-packager.requirements.txt",
+      "runtime_dependency_count": 3,
+      "sbom": "model-packager.cyclonedx.json",
+      "sbom_component_count": 3,
+      "smoke_version": "1.1.1",
+      "status": "PASSED",
+      "vulnerability_records": 0,
+      "wheel": {
+        "bytes": 6316,
+        "filename": "motionforge_model_packager-1.1.1-py3-none-any.whl",
+        "sha256": "2e7ffb73086c579806014ff027db4dfc908aba4bf314332465c98eb9e6687fbd"
+      }
+    }
+  ],
+  "executed_at": "2026-07-22T04:39:41+00:00",
+  "gate": {
+    "failures": [],
+    "sboms_verified": 3,
+    "source_files_considered": 302,
+    "status": "PASSED",
+    "text_files_secret_scanned": 285,
+    "wheels_verified": 3
+  },
+  "host": {
+    "architecture": "arm64",
+    "platform": "macOS-26.5.1-arm64-arm-64bit",
+    "python": "3.12.13"
+  },
+  "network_audit": {
+    "executed": true,
+    "service": "OSV via pip-audit",
+    "status": "PASSED"
+  },
+  "pinned_tools": {
+    "hatchling": "1.31.0",
+    "pip": "26.1.2",
+    "pip-audit": "2.10.1",
+    "pyinstaller": "6.21.0"
+  },
+  "production_acceptance": "NOT_EXECUTED",
+  "real_acceptance": "NOT_EXECUTED",
+  "schema_version": 1,
+  "status": "PASSED"
+}

@@ -1,0 +1,37 @@
+{
+  "schema": "motionforge-gpu-worker-image-v1",
+  "version": "1.1.1",
+  "image_name": "MotionForgeAI-Wan22-GPU-Worker-1.1.1",
+  "agent_version": "1.1.1",
+  "agent_wheel": "motionforge_gpu_agent-1.1.1-py3-none-any.whl",
+  "agent_wheel_sha256": "16a078aebfa4b89632a11dde6ed39d51a58890436ef0ccf8d98d6d82668867e4",
+  "python": ">=3.11,<3.14",
+  "comfyui_commit": "bb131be9e83d2f773c90f1d6f1e4b248a498c8c5",
+  "reference_runtime": {
+    "platform": "Linux x86_64",
+    "gpu": "NVIDIA RTX 4090 D 24GB",
+    "torch": "2.8.0+cu128",
+    "cuda_runtime": "12.8"
+  },
+  "required_nodes": [
+    "MotionForgeLicensedLoraLoaderModelOnlyV2"
+  ],
+  "motionforge_node_file_sha256": "e008d581b2e5b5cc7a84699ab3ead691717334edd49ffec6b4b8e8d6bea38ca7",
+  "base_architectures": [
+    "wan2.2-i2v-a14b"
+  ],
+  "model_aliases": {
+    "wan22_high_noise_model": "wan2.2_i2v_A14b_high_noise_scaled_fp8_e4m3_lightx2v_4step_comfyui.safetensors",
+    "wan22_low_noise_model": "wan2.2_i2v_A14b_low_noise_scaled_fp8_e4m3_lightx2v_4step_comfyui.safetensors",
+    "wan22_vae": "wan_2.1_vae.safetensors",
+    "wan22_text_encoder": "umt5_xxl_fp8_e4m3fn_scaled.safetensors"
+  },
+  "image_excludes": [
+    "MotionForge device credentials and private keys",
+    "NAS addresses and credentials",
+    "customer or training LoRA files",
+    "ComfyUI outputs and job logs",
+    "GitHub credentials and SSH private keys"
+  ],
+  "local_inference_validation": "NOT_EXECUTED_BY_DESIGN"
+}

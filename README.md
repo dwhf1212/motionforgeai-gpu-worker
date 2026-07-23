@@ -1,4 +1,4 @@
-# MotionForgeAI GPU Worker 1.1.1
+# MotionForgeAI GPU Worker 1.1.2
 
 这是 MotionForge AI 桌面端连接客户自有 GPU 的最小公开组件，可用于 AutoDL 镜像、Linux 云电脑和 Windows 本地 GPU 电脑。
 
@@ -11,7 +11,7 @@
 - 在不执行推理的前提下检查控制平面、ComfyUI 和必要节点；
 - 保存 AutoDL 镜像前检查密钥、LoRA、日志和输出残留。
 
-本仓库不包含 Wan2.2 权重、用户 LoRA、NAS 地址、设备凭据、桌面端私有源码或历史输出。客户授权 LoRA 由 MotionForge GPU Agent 在任务执行期间获取，ComfyUI 不应直接访问 NAS。
+本仓库不复制 Wan2.2 权重，镜像通过 AutoDL.Art 公共模型软链接调用高噪、低噪、VAE 与 UMT5。镜像不包含用户 LoRA、NAS 地址、设备凭据、桌面端私有源码或历史输出。客户授权 LoRA 由 MotionForge GPU Agent 在任务执行期间获取，ComfyUI 不应直接访问 NAS。MotionForge 授权节点在客户镜像中以 Linux x86_64 CPython 3.12 二进制扩展交付。
 
 安装器只接受 HTTPS Python 依赖源，并使用随包发布的精确版本锁文件和已校验 Agent wheel。受限网络可通过 `--pip-index-url https://可信镜像/simple` 指定可信 HTTPS 镜像；明文 HTTP 源会被拒绝。
 
@@ -19,7 +19,7 @@
 
 ### AutoDL 镜像
 
-1. 从 `MotionForgeAI-Wan22-GPU-Worker-1.1.1` 镜像创建实例。
+1. 从 `MotionForgeAI-1.1.2` 镜像创建实例。
 2. 在终端进入 `/root/motionforgeai-gpu-worker`。
 3. 在 MotionForge AI 桌面端打开“GPU 设备”，点击“生成配对码”。
 4. 运行 `./pair.sh`，按提示输入一次性配对码。
@@ -97,8 +97,8 @@ python3 worker.py self-test
 ## AutoDL Art 发布资料
 
 - GitHub 仓库建议名：`motionforgeai-gpu-worker`
-- 镜像名称：`MotionForgeAI-Wan22-GPU-Worker-1.1.1`
-- 镜像描述：`MotionForge AI 的 Wan2.2 GPU Worker，内含固定版本 ComfyUI 运行环境、GPU Agent、授权 LoRA 节点以及首次启动配对和镜像安全自检。模型、LoRA 与设备凭据不随镜像分发。`
+- 镜像名称：`MotionForgeAI-1.1.2`
+- 镜像描述：`MotionForge AI Wan2.2 GPU Worker，包含固定版本 ComfyUI、GPU Agent、MF 工作流和授权节点。`
 
 ## 发布边界
 
